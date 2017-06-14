@@ -52,7 +52,7 @@ service.useHostnameOverIP=false
 
 `service.registrar.host` is the URL where the service registrar is active
 
-`service.useHostnameOverIP` tell the library what type of URL to use when registering the service, URL containing the IP addres where the service is running or an URL containing the hostname.
+`service.useHostnameOverIP` tells the library what type of URL to use when registering the service, URL containing the IP addres where the service is running or an URL containing the hostname.
 
 
 
