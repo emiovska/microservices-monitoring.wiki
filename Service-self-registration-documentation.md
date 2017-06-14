@@ -50,7 +50,7 @@ service.useHostnameOverIP=false
 
 `service.deregisration.endpoint` is the endpoint where the service will send a GET request to deregistrar from the service registrar
 
-`service.registrar.host` is the host where the service registrar is active
+`service.registrar.host` is the URL where the service registrar is active
 
 `service.useHostnameOverIP` tell the library what type of URL to use when registering the service, URL containing the IP addres where the service is running or an URL containing the hostname.
 
