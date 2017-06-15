@@ -1,6 +1,7 @@
 # 1. Overview
+Every microservice can run one or more instances of it self anywhere on the cloud on different locations (host and port).
 
-The main purpose of the library is to provide self service registration. This library will listen when the service starts up/shuts down and will notify the service registrar about the current service state.
+The main purpose of the library is to provide self service registration. This library will listen when the service starts up/shuts down and will send the host and port on which is running and the healthcheck endpoint to the service registrar for registration.
 
 # 2. Usage
 
@@ -10,7 +11,7 @@ To use this library first you need to add this lines in the pom.xml file
 <repositories>
      <repository>
           <id>GitHub repository</id>
-          <url>https://github.com/emiovska/microservices-monitoring/tree/lib-repository/self-service-registartion</url>
+          <url>https://github.com/emiovska/microservices-monitoring/tree/lib-repository</url>
      </repository>
 </repositories>
 ```
