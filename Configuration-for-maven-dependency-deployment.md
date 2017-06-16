@@ -1,4 +1,3 @@
-# Configuration for maven dependency deployment
 
 This deployment method is using the github [site-maven-plugin](https://github.com/github/maven-plugins#readme) to push your artifacts to github and does not require you to learn new maven commands because it ties down to the standard maven deploy command `mvn deploy`. Note that with this method you can deploy only to your repository unless someone gives you a username and a password/token to authenticate to the repository you want to deploy.
 
