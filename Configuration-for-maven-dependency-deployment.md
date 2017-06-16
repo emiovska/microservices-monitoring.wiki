@@ -99,3 +99,14 @@ _**Attention:**_ the server id (github) must be equal with the server id provide
 As a final step just call `mvn clean deploy` and the project will be deployed to your GitHub repository, configured in the `<properties>` tag.
 
 **_Note:_** If you are getting an error message `Error creating commit: Invalid request. For 'properties/name', nil is not a string.` you need to provide a `Name` to your GitHub account (In the [settings](https://github.com/settings/profile) view, populate the Name field).
+
+When using the deployed dependencies, you need to add the following lines into the project's `pom.xml`
+
+```
+<repositories>
+     <repository>
+          <id>GitHub repository</id>
+          <url>https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME/raw/YOUR_BRANCH_NAME</url>
+     </repository>
+</repositories>
+```
