@@ -11,7 +11,7 @@ To use this library first you need to add this lines in the pom.xml file
 <repositories>
      <repository>
           <id>GitHub repository</id>
-          <url>https://github.com/emiovska/microservices-monitoring/tree/lib-repository</url>
+          <url>https://github.com/RisteJovanoski/maven-repositories/raw/maven-repositories</url>
      </repository>
 </repositories>
 ```
